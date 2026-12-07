@@ -6,9 +6,9 @@
 
 Jump up through hand-drawn worlds, collect coins, and unlock realms. Each realm has its own mini-game, skill tree and boss fights. Built in Unity for iOS and Android under my company, [4bestudio](https://4bestudio.com).
 
-![Status](https://img.shields.io/badge/status-in_development-8A6FE8)
+![Status](https://img.shields.io/badge/status-in%20development-8A6FE8)
 ![Unity](https://img.shields.io/badge/Unity_6-C%23-222?logo=unity&logoColor=white)
-![Platforms](https://img.shields.io/badge/iOS_%26_Android-coming_soon-444)
+![Platforms](https://img.shields.io/badge/platforms-iOS%20%7C%20Android-444444)
 
 > The game is in active development and the source code is private. The screenshots are from the current dev build, so things will change.
 
